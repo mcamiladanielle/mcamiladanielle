@@ -2,7 +2,7 @@
 
 Analista de dados com experiência em **Power BI** e **linguagem R**, MBA em Data Science and Analytics e trajetória em consultoria de engenharia e meio ambiente, transformando dados de projetos em indicadores para tomada de decisão.
 
-📍 Contagem/Belo Horizonte – MG · Aberta a oportunidades remotas e híbridas
+📍 Contagem/Belo Horizonte – MG · Aberta a oportunidades remotas, híbridas ou presencial
 
 ## 🛠️ Ferramentas
 
