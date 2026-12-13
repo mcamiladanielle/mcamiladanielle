@@ -27,3 +27,5 @@ Analista de dados com experiência em **Power BI** e **linguagem R**, MBA em Dat
 ## 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/camilamendoncas)
+
+🎨 Portfólio: https://www.canva.com/design/DAGki8BYjJ4/TlZs28UFQMW_pgmSBEfrTg/edit?utm_content=DAGki8BYjJ4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
